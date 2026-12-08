@@ -7,7 +7,8 @@
     "sidebar": "hide",
     "scrollbar": false,
     "thinking": "hide",
-    "grouping": "auto"
+    "grouping": "auto",
+    "verbosity": "medium"
   },
   "animations": true,
   "tabs": {

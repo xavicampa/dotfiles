@@ -4,7 +4,7 @@ return {
   opts = {
     -- llama-swap, bridged through OpenCode's ACP mode (reuses the
     -- `local` provider in ~/.config/opencode + local-model-discovery plugin)
-    provider = "opencode-acp",
+    provider = "kiro-acp",
 
     -- Built-in definitions already work as-is:
     --   opencode-acp -> `opencode acp`  (models: local/qwen3.8-flash-next (alias, pinned as
