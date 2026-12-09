@@ -171,6 +171,18 @@
       "name": "Local",
       "options": {
         "baseURL": "http://localhost:8080/v1"
+      },
+      "models": {
+        "qwen4": {
+          "settings": {
+            "reasoningEffort": "high"
+          }
+        },
+        "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF:IQ3_S": {
+          "settings": {
+            "reasoningEffort": "high"
+          }
+        }
       }
     }
   },
